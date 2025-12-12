@@ -1,0 +1,52 @@
+Kryteria oceny
+Projekt będzie oceniany wg kryteriów sformułowanych poniżej.
+Uwaga 1: Nie jest w żaden sposób wymagane pełne pokrycie aplikacji testami,
+dla punktacji istotne są kryteria sformułowane poniżej, zarówno w ujęciu
+jakościowym (w sposób zgodny z podanym niżej opisem), jak i ilościowym (w
+sposób zgodny z podanymi poniżej wartościami).
+Uwaga 2: We wstępie rozwiązania proszę przedstawić krótki, dwu- trzyzdaniowy opis aplikacji testowej oraz istotnych jej cech z punktu widzenia
+procesu testowego.
+
+Wśród kryteriów punktacji wskazać można, co następuje.
+1. Plan testów: 0 – 20 pkt, w tym:
+i. określenie co najmniej trzech celów testowania: 0 – 3 pkt, gdzie 1
+cel = 1 pkt
+ii. określenie co najmniej trzech planowanych technik testowych wraz
+ze sposobem testowania (manualne i/lub automatyczne) oraz wskazanie
+ich znaczenia w kontekście celów testowania: 0 – 6 pkt, gdzie 1
+technika wraz z określonym sposobem = 1 pkt, znaczenie techniki w
+kontekście celu = 1 pkt,
+iii. określenie zakresu testów w kontekście testowanej aplikacji: 0 –
+3 pkt, gdzie 1 przykład zakresu dla 1 techniki testowej = 1 pkt,
+iv. zaplanowanie sposobu dostarczenia środowiska testowego oraz
+danych testowych: 0 – 2 pkt, gdzie środowisko testowe = 1 pkt, dane
+testowe = 1 pkt,
+v. zdefiniowanie potencjalnych zagrożeń, o ile występują, lub
+uzasadnienie braku istnienia zagrożeń: 0 – 2 pkt, gdzie 1
+zagrożenie = 1 pkt lub 1 argument za brakiem zagrożeń = 1 pkt,
+vi. zdefiniowanie fragmentu ramowego harmonogramu testów: 0 – 2 pkt,
+gdzie 1 wpis w harmonogramie = 1 pkt,
+vii. określenie przykładowego składu Zespołu oraz zakresu
+odpowiedzialności w ramach Zespołu: 0 – 2 pkt, gdzie ustalenie
+składu Zespołu = 1 pkt, zakres odpowiedzialności dla każdego
+Uczestnika Zespołu: 0 – 1 pkt.
+Uwaga: w żaden sposób nie jest wymagane podawanie prawdziwych
+nazwisk ani odniesienie do realnego składu Zespołu Projektowego,
+chodzi o koncepcję planu testów w ramach hipotetycznego Zespołu
+Testerskiego.
+2. Techniki testowe: 0 - 20 punktów, w tym:
+i. zaprojektowanie i realizacja dowolnych dwóch technik testowych z
+technik testowych założonych w ramach planu testów, gdzie 1
+technika testowa = 0 – 10 pkt, w tym jedna zaprojektowana i
+zrealizowana aktywność w ramach techniki testowej = 2 pkt.
+7
+3. Metryki: 0 – 10 pkt, w tym:
+i. wskazanie i uzasadnienie zastosowania co najmniej jednej metryki
+dla aplikacji testowej: 0 – 5 pkt, gdzie wskazanie metryki = 2 pkt,
+uzasadnienie wyboru metryki = 3 pkt,
+ii. wskazanie i uzasadnienie zastosowania co najmniej jednej metryki
+procesu testowego: 0 – 5 pkt, gdzie wskazanie metryki = 2 pkt,
+uzasadnienie wyboru metryki = 3 pkt.
+4. Raport z procesu testowego, zawierający elementy istotne z punktu
+widzenia założeń i działań wskazanych powyżej: 0 – 10 pkt.
+5. Demonstracja projektu: 0 – 10 pkt.
